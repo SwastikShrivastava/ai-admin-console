@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+  --color-ink: #1c1915;
+  --color-paper: #f3efe7;
+  --color-card: #fffdf8;
+  --color-line: #e4dcd0;
+  --color-muted: #6e655c;
+  --color-accent: #0f5c50;
+  --color-accent-soft: #e3f2ee;
+  --color-danger: #a33b24;
+  --color-danger-soft: #f8e7e1;
+  --color-warn: #8a5a12;
+  --color-warn-soft: #f8efd4;
+  --color-info: #1e4d7b;
+  --color-info-soft: #e6eef6;
+  --color-sidebar: #241f1b;
+  --color-sidebar-muted: #b7aea3;
+}
+
+body {
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-sans), "Avenir Next", "Segoe UI", sans-serif;
+}
+
+input,
+select,
+button {
+  font: inherit;
+}
